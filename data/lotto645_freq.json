@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-24T20:36:31.161Z",
+  "updatedAt": "2026-12-25T20:30:40.296Z",
   "health": {
     "status": "ok",
     "reasons": [],
@@ -32,8 +32,8 @@
             "drwNo": 1255,
             "sources": [
               "smok95-pages",
-              "smok95-jsdelivr",
-              "smok95-raw"
+              "smok95-raw",
+              "smok95-jsdelivr"
             ]
           }
         ],
@@ -42,8 +42,8 @@
             "sig": "1255|4,14,16,23,31,45|b27|2026-12-19",
             "sources": [
               "smok95-pages",
-              "smok95-jsdelivr",
-              "smok95-raw"
+              "smok95-raw",
+              "smok95-jsdelivr"
             ]
           }
         ]
